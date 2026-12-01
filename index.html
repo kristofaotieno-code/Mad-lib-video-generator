@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mad Libs</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Mad libs</h1>
+        <label for="name"> A Name:</label>
+        <input id="name" type="text" placeholder="kristofa">
+        <label for="place">A place</label>
+        <input id="place" type="text" placeholder="the school cafeteria">
+        <label for="action">An action ending in "ing":</label>
+        <input id="action" type="text" placeholder="juggling flaming pineapples">
+        <button id="go">Write my story </button>
+        <p id="text"></p>
+        <script>
+            function makeStory(userName,Place, Action) {
+                return `One day, ${userName} was walking through ${Place} when they saw a group of people ${Action}. It was the most amazing thing they had ever seen!`;
+            }
+            function showStory() {
+                const userName = document.getElementById("name").value.trim();
+                const Place = document.getElementById("place").value.trim();
+                const Action = document.getElementById("action").value.trim();
+                const story = makeStory(userName, Place, Action);
+                document.getElementById("text").innerText = story;
+            }
+            document.getElementById("go").addEventListener("click", showStory);
+        </script>
+    </body>
+</html>

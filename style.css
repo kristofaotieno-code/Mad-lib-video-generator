@@ -1,0 +1,22 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 30rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+input{
+    display: block;
+    margin-bottom: 1rem;    
+    padding: 0.5rem;
+}
+button{
+    padding: 0.6rem 1.2rem;
+    background :royalblue;
+    color:white;
+    border:none;
+    border-radius: 0.3rem;       
+}
+#text{
+    font-size: 1.2rem;
+    line-height: 1.7;
+}
